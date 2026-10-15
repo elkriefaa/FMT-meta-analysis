@@ -2,9 +2,9 @@
 
 This repository contains the complete analytical pipelines and code required to reproduce all figures, tables, and statistical analyses for the FMT meta-analysis study (Fecal microbiota transplantation in immuno-oncology: clinical relevance of bacterial engraftment and loss in patients with solid tumors).
 
-Input data
+**Overview**
 
-All downstream analyses and statistical modeling were conducted using unified study metadata (metadata.xlsx), which incorporated sample-level attributes, patient-level clinical variables, and exact administration timelines for antibiotics and corticosteroids, together with a SGB relative abundance matrix including 700 metagenomic samples (700otu.csv).
+All downstream analyses and statistical modeling were conducted using unified study metadata (metadata.xlsx), which incorporated sample-level attributes, patient-level clinical variables, and exact administration timelines for antibiotics and corticosteroids, combined with taxonomic and functional profiling datasets from 700 samples.
 
 **1. Clinical response rates, safety meta-analysis, quality assessment (1_Figure1A-B_EDF3_SF2_SF3)**
 
@@ -38,7 +38,7 @@ MaAsLin_taxonomy.R was applied to identify specific SGBs associated with clinica
 
 **8. Identification of Persistently Lost Bacterial Taxa in Responders (8_Figure3_SF5B-C_SF6-7)**
 
-Recipient-specific bacterial loss frequencies relative to baseline carriage were tested using hypergeometric enrichment tests (phyper) (heatmap_loss_bacteria.R; Figure 3). A heatmap displaying the top 50 lost bacteria across cohorts in responders was established, and robustness was evaluated via leave-one-out sensitivity analyses, cross-cohort Jaccard similarity matrices, and carriage comparisons between healthy FMT donors and pre-treatment recipients (Figure 3, Supplementary Figure 5B-C, Supplementary Figure 6-7).
+Recipient-specific bacterial loss frequencies relative to baseline carriage were tested using hypergeometric enrichment tests (phyper) (heatmap_loss_bacteria.R; Figure 3). A heatmap presenting the top 50 lost bacteria across cohorts in responders was established, and robustness was evaluated via leave-one-out sensitivity analyses, cross-cohort Jaccard similarity matrices, and carriage comparisons between healthy FMT donors and pre-treatment recipients (Figure 3, Supplementary Figure 5B-C, Supplementary Figure 6-7).
 
 **9. MaAsLin3 Functional Metabolic Pathway Analysis (9_Figure4_SF8_SF9)**
 
