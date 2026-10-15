@@ -36,10 +36,10 @@ Inter-metric correlations between strain loss rates, strain sharing rates (SSR),
 
 MaAsLin_taxonomy.R was applied to identify specific SGBs associated with clinical response and Grade ≥3 irAEs, adjusting for study cohort, longitudinal timepoint, sequencing depth, and patient random effects (Extended Data Figure 5E, Extended Data Figure 8, Supplementary Figure 4).
 
-**8. Identification of Persistently Lost Bacterial Taxa in Responders (8_Figure3_SF5B-C_SF6-7)**
+**8. Identification of persistently lost bacterial taxa in Responders (8_Figure3_SF5B-C_SF6-7)**
 
 Recipient-specific bacterial loss frequencies relative to baseline carriage were tested using hypergeometric enrichment tests (phyper) (heatmap_loss_bacteria.R; Figure 3). A heatmap presenting the top 50 lost bacteria across cohorts in responders was used for visualization, and leave-one-out sensitivity analyses was also performed using cross-cohort Jaccard similarity matrices (Figure 3, Supplementary Figure 5B-C, Supplementary Figure 6-7).
 
-**9. MaAsLin 3 Functional Metabolic Pathway Analysis (9_Figure4_SF8_SF9)**
+**9. MaAsLin 3 Functional metabolic pathway analysis (9_Figure4_SF8_SF9)**
 
 HUMAnN unstratified functional pathway profiles were analyzed using MaAsLin 3 (maaslin_biocyc.R) to identify differential pathways associated with post-FMT response and Grade ≥3 irAEs. Significant metabolic alterations were presented via volcano plots and Sankey diagrams linking specific metabolic pathways to functional categories (Figure 4, Supplementary Figures 8 & 9).
