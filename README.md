@@ -1,6 +1,6 @@
 # FMT-meta-analysis
 
-This repository contains the code required to reproduce figures, tables, and statistical analyses for the FMT meta-analysis study (Fecal microbiota transplantation in immuno-oncology: clinical relevance of bacterial engraftment and loss in patients with solid tumors).
+This repository contains the code required to reproduce figures, tables, and statistical analyses for the FMT meta-analysis study (Clinical relevance of bacterial engraftment in combined immunotherapy and fecal microbiota transplantation in individuals with solid tumors).
 
 **Overview**
 
